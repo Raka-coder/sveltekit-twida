@@ -54,7 +54,7 @@
 		"husky": "^9.1.7",
 		"layerchart": "^2.0.0-next.48",
 		"mode-watcher": "^1.1.0",
-		"mysql2": "^3.20.0",
+		"mysql2": "^3.27.0",
 		"paneforge": "^1.0.2",
 		"playwright": "^1.59.1",
 		"prettier": "^3.8.1",
